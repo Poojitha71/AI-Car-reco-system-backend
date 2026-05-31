@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "brand": "Hyundai",
+    "model": "Creta",
+    "price": 1150000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 17.4,
+    "safetyRating": 3
+  },
+  {
+    "id": 2,
+    "brand": "Hyundai",
+    "model": "Venue",
+    "price": 790000,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "seatingCapacity": 5,
+    "mileage": 18.3,
+    "safetyRating": 4
+  },
+  {
+    "id": 3,
+    "brand": "Hyundai",
+    "model": "Verna",
+    "price": 1100000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 20.6,
+    "safetyRating": 5
+  },
+  {
+    "id": 4,
+    "brand": "Tata",
+    "model": "Nexon",
+    "price": 850000,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "seatingCapacity": 5,
+    "mileage": 17.4,
+    "safetyRating": 5
+  },
+  {
+    "id": 5,
+    "brand": "Tata",
+    "model": "Punch",
+    "price": 650000,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "seatingCapacity": 5,
+    "mileage": 20.1,
+    "safetyRating": 5
+  },
+  {
+    "id": 6,
+    "brand": "Tata",
+    "model": "Harrier",
+    "price": 1550000,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 16.8,
+    "safetyRating": 5
+  },
+  {
+    "id": 7,
+    "brand": "Mahindra",
+    "model": "XUV700",
+    "price": 1400000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seatingCapacity": 7,
+    "mileage": 16.5,
+    "safetyRating": 5
+  },
+  {
+    "id": 8,
+    "brand": "Mahindra",
+    "model": "Scorpio N",
+    "price": 1350000,
+    "fuelType": "Diesel",
+    "transmission": "Manual",
+    "seatingCapacity": 7,
+    "mileage": 15.4,
+    "safetyRating": 5
+  },
+  {
+    "id": 9,
+    "brand": "Mahindra",
+    "model": "Thar",
+    "price": 1200000,
+    "fuelType": "Diesel",
+    "transmission": "Manual",
+    "seatingCapacity": 4,
+    "mileage": 15.2,
+    "safetyRating": 4
+  },
+  {
+    "id": 10,
+    "brand": "Mahindra",
+    "model": "XUV 3XO",
+    "price": 800000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 18.2,
+    "safetyRating": 5
+  },
+  {
+    "id": 11,
+    "brand": "Maruti Suzuki",
+    "model": "Brezza",
+    "price": 850000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 19.8,
+    "safetyRating": 4
+  },
+  {
+    "id": 12,
+    "brand": "Maruti Suzuki",
+    "model": "Grand Vitara",
+    "price": 1150000,
+    "fuelType": "Hybrid",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 27.9,
+    "safetyRating": 4
+  },
+  {
+    "id": 13,
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "price": 670000,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "seatingCapacity": 5,
+    "mileage": 22.3,
+    "safetyRating": 3
+  },
+  {
+    "id": 14,
+    "brand": "Maruti Suzuki",
+    "model": "Fronx",
+    "price": 760000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 21.8,
+    "safetyRating": 4
+  },
+  {
+    "id": 15,
+    "brand": "Honda",
+    "model": "City",
+    "price": 1200000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 18.4,
+    "safetyRating": 5
+  },
+  {
+    "id": 16,
+    "brand": "Honda",
+    "model": "Elevate",
+    "price": 1150000,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "seatingCapacity": 5,
+    "mileage": 16.9,
+    "safetyRating": 5
+  },
+  {
+    "id": 17,
+    "brand": "Kia",
+    "model": "Seltos",
+    "price": 1100000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 17.7,
+    "safetyRating": 3
+  },
+  {
+    "id": 18,
+    "brand": "Kia",
+    "model": "Sonet",
+    "price": 800000,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 24.1,
+    "safetyRating": 3
+  },
+  {
+    "id": 19,
+    "brand": "Kia",
+    "model": "Carens",
+    "price": 1050000,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "seatingCapacity": 7,
+    "mileage": 16.5,
+    "safetyRating": 3
+  },
+  {
+    "id": 20,
+    "brand": "Tata",
+    "model": "Curvv",
+    "price": 1000000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "seatingCapacity": 5,
+    "mileage": 18.5,
+    "safetyRating": 5
+  }
+]
